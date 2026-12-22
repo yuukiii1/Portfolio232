@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site lives in a subfolder, so Netlify has to install and build from there.
+# Every path below is relative to this base directory.
+[build]
+  base = "Portfolio Website"
+  # Plain HTML/CSS/JS: nothing to compile. Dependencies are only used by the functions.
+  command = "echo Static portfolio ready"
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
